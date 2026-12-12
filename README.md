@@ -213,14 +213,14 @@ Essa experiência contribui com responsabilidade, gestão de tempo e organizaç�
 
 Projetos próprios atualizados automaticamente, sem incluir forks, repositórios arquivados ou este repositório de perfil.
 
+- **[challenge-ONE-portfolio](https://github.com/MarceloRodrigues1853/challenge-ONE-portfolio)** — repositório criado como parte de desafio de projeto da Formação Front-End\_ONT6 Alura
+  Linguagem principal: HTML · Stars: 0 · Último push: 2026-12-12
+
 - **[simulador-piano](https://github.com/MarceloRodrigues1853/simulador-piano)** — # Simulador de Piano - Bem-vindo ao projeto Simulador de Piano com JavaScript!
   Linguagem principal: JavaScript · Stars: 2 · Último push: 2026-11-04
 
 - **[artefact-ai-engineer](https://github.com/MarceloRodrigues1853/artefact-ai-engineer)** — Python customer service agent for Empório da Música — Artefact AI Engineer challenge.
   Linguagem principal: Python · Stars: 0 · Último push: 2026-11-03
-
-- **[challenge-ONE-portfolio](https://github.com/MarceloRodrigues1853/challenge-ONE-portfolio)** — repositório criado como parte de desafio de projeto da Formação Front-End\_ONT6 Alura
-  Linguagem principal: HTML · Stars: 0 · Último push: 2026-10-27
 
 - **[mini-core-api](https://github.com/MarceloRodrigues1853/mini-core-api)** — Projeto criado pra treinar e aplicar conceitos de desenvolvimento do incio ate a entrega final
   Linguagem principal: JavaScript · Stars: 0 · Último push: 2026-10-14
@@ -252,7 +252,7 @@ Projetos próprios atualizados automaticamente, sem incluir forks, repositórios
 
 </div>
 
-Dados consultados em **2026-12-11**. Repositórios públicos incluem forks; stars são somadas apenas nos projetos próprios. Quando disponíveis, commits, issues, PRs e reviews representam contribuições dos últimos 12 meses retornadas pelo GitHub.
+Dados consultados em **2026-12-12**. Repositórios públicos incluem forks; stars são somadas apenas nos projetos próprios. Quando disponíveis, commits, issues, PRs e reviews representam contribuições dos últimos 12 meses retornadas pelo GitHub.
 
 [Consultar contribuições no perfil](https://github.com/MarceloRodrigues1853?tab=overview)
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "MarceloRodrigues1853",
-  "collected_at": "2026-12-11T05:08:01+00:00",
+  "collected_at": "2026-12-12T04:58:16+00:00",
   "profile": {
     "name": "Marcelo Rodrigues",
     "headline": "Desenvolvedor Full Stack | Estudante de Ciência da Computação",
@@ -28,11 +28,11 @@
     "stars": 9,
     "contributions": {
       "startedAt": "2025-12-07T03:00:00Z",
-      "endedAt": "2026-12-12T02:59:59Z",
-      "totalCommitContributions": 298,
+      "endedAt": "2026-12-13T02:59:59Z",
+      "totalCommitContributions": 302,
       "totalIssueContributions": 0,
-      "totalPullRequestContributions": 44,
-      "totalPullRequestReviewContributions": 11
+      "totalPullRequestContributions": 45,
+      "totalPullRequestReviewContributions": 13
     }
   },
   "language_basis": "primary_language_per_public_nonfork_repository",
@@ -365,7 +365,7 @@
       "description": "repositório criado como parte de desafio de projeto da Formação Front-End_ONT6 Alura",
       "language": "HTML",
       "stars": 0,
-      "pushed_at": "2026-10-27T20:30:10Z",
+      "pushed_at": "2026-12-12T01:26:19Z",
       "updated_at": "2026-10-27T20:30:16Z",
       "fork": false,
       "archived": false
@@ -857,7 +857,7 @@
       "description": "Config files for my GitHub profile.",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-10T02:10:35Z",
+      "pushed_at": "2026-12-11T05:08:06Z",
       "updated_at": "2026-11-11T20:08:49Z",
       "fork": false,
       "archived": false
