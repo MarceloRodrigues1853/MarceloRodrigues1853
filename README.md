@@ -36,7 +36,7 @@ Clique nas imagens para abrir a demo ou o repositório. Expanda as decisões doc
 <h3>Sistema de Pedidos em Go</h3>
 <p>Pedidos, reserva de estoque e pagamentos fictícios com processamento assíncrono, painel web e tutor documental.</p>
 <p><strong>Go · PostgreSQL · RabbitMQ · React · RAG</strong></p>
-<p>Último push: 2026-10-02 · Stars: 0</p>
+<p>Último push: 2026-12-14 · Stars: 0</p>
 <details><summary>Decisões documentadas</summary>
 <ul><li>Saga compensa falhas de pagamento e devolve o estoque.</li><li>Camadas separam domínio, casos de uso e persistência.</li><li>O tutor documental indica fontes e recusa respostas sem evidência.</li></ul>
 <p><a href="https://github.com/MarceloRodrigues1853/ada_go-desafio_pedidos#readme">Ler documentação</a></p>
@@ -213,6 +213,9 @@ Essa experiência contribui com responsabilidade, gestão de tempo e organizaç�
 
 Projetos próprios atualizados automaticamente, sem incluir forks, repositórios arquivados ou este repositório de perfil.
 
+- **[ada\_go-desafio\_pedidos](https://github.com/MarceloRodrigues1853/ada_go-desafio_pedidos)** — Repositório criado para o desevolvimento dos módulos da formação em Go da ADA Ser+Tech Núclea.
+  Linguagem principal: Go · Stars: 0 · Último push: 2026-12-14
+
 - **[challenge-ONE-portfolio](https://github.com/MarceloRodrigues1853/challenge-ONE-portfolio)** — repositório criado como parte de desafio de projeto da Formação Front-End\_ONT6 Alura
   Linguagem principal: HTML · Stars: 0 · Último push: 2026-12-12
 
@@ -224,9 +227,6 @@ Projetos próprios atualizados automaticamente, sem incluir forks, repositórios
 
 - **[mini-core-api](https://github.com/MarceloRodrigues1853/mini-core-api)** — Projeto criado pra treinar e aplicar conceitos de desenvolvimento do incio ate a entrega final
   Linguagem principal: JavaScript · Stars: 0 · Último push: 2026-10-14
-
-- **[ada\_go-desafio\_pedidos](https://github.com/MarceloRodrigues1853/ada_go-desafio_pedidos)** — Repositório criado para o desevolvimento dos módulos da formação em Go da ADA Ser+Tech Núclea.
-  Linguagem principal: Go · Stars: 0 · Último push: 2026-10-02
 
 - **[jungle-gaming-backend-challenge](https://github.com/MarceloRodrigues1853/jungle-gaming-backend-challenge)** — Desafio técnico Backend Developer — Go (Jungle Gaming)
   Linguagem principal: Go · Stars: 0 · Último push: 2026-09-27
@@ -252,7 +252,7 @@ Projetos próprios atualizados automaticamente, sem incluir forks, repositórios
 
 </div>
 
-Dados consultados em **2026-12-14**. Repositórios públicos incluem forks; stars são somadas apenas nos projetos próprios. Quando disponíveis, commits, issues, PRs e reviews representam contribuições dos últimos 12 meses retornadas pelo GitHub.
+Dados consultados em **2026-12-15**. Repositórios públicos incluem forks; stars são somadas apenas nos projetos próprios. Quando disponíveis, commits, issues, PRs e reviews representam contribuições dos últimos 12 meses retornadas pelo GitHub.
 
 [Consultar contribuições no perfil](https://github.com/MarceloRodrigues1853?tab=overview)
 
